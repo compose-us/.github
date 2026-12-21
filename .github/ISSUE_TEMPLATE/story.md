@@ -13,3 +13,5 @@ Als <Rolle> möchte ich <Ziel>, damit <Nutzen>.
 
 ## Links
 - 
+
+<!-- Für Bots: Dieses Issue nur schließen, wenn ein Mensch (Assignee) ausdrücklich abgenommen hat und die Kriterien oben belegt sind. Vorher einen Abschluss-Kommentar mit Beleg (Link, Befehl mit Ausgabe oder Screenshot) und „Size geschätzt X, Ist Y“ schreiben. Merge und Deploy gibt immer ein Mensch frei. -->
