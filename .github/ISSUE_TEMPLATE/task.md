@@ -6,6 +6,7 @@ labels: []
 type: Task
 ---
 
+<!-- Schritte: unter 15 min als Checkbox, 15 min bis 1 h als Sub-Issue vom Typ Subtask, ab 1 h eigenes Issue unter dem Feature. -->
 ## Was ist zu tun
 - [ ] 
 

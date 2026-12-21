@@ -6,6 +6,7 @@ labels: []
 type: Story
 ---
 
+<!-- Schritte: unter 15 min als Checkbox, 15 min bis 1 h als Sub-Issue vom Typ Subtask, ab 1 h eigenes Issue unter dem Feature. -->
 Als <Rolle> möchte ich <Ziel>, damit <Nutzen>.
 
 ## Akzeptanzkriterien
